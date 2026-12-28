@@ -17,6 +17,7 @@ app.use("/api/chat", rateLimit({
 app.use(express.static("public"));
 
 app.post("/api/chat", async (req, res) => {
+console.log("CHAT REQUEST RECEIVED");
   try {
     const { message, personality } = req.body;
 
