@@ -36,7 +36,7 @@ Yumor: ${personality.humor}/100.
 
     res.json({ reply: response.output_text });
   } catch (error) {
-    console.error(error);
+    (console.error("IRON-CHI ERROR:", error);
     res.status(500).json({ reply: "Server xətası baş verdi." });
   }
 });
