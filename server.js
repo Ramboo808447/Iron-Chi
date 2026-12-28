@@ -41,7 +41,9 @@ Yumor: ${personality.humor}/100.
   }
 });
 
-app.listen(3000,"0.0.0.0", () => {
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, "0.0.0.0", () => {
   console.log("Iron-Chi: http://127.0.0.1:3000");
 });
 
