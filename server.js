@@ -23,6 +23,7 @@ console.log("CHAT REQUEST RECEIVED");
 
     const response = await client.responses.create({
       model: "gpt-6-luna",
+tools: [{ type: "web_search" }],
       instructions: `
 Sənin adın ${personality.name || "Iron-Chi"}.
 Danışıq tərzin: ${personality.style}.
